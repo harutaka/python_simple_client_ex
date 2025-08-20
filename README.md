@@ -12,6 +12,12 @@ https://docs.astral.sh/uv/
 $ curl -LsSf https://astral.sh/uv/install.sh | sh
 ```
 
+もしくは、バージョン管理ツールのmiseを使用してインストールします。
+
+```bash
+$ mise use -g uv@latest
+```
+
 ### 仮想環境の構築
 次に仮想環境を構築します。以下コマンドを実行します。
 
